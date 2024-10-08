@@ -4,9 +4,6 @@ Quarkus 3.8 presents a random incompatibility with Processor decorators annotate
 If you are using custom Processor decorators, this is what you will need to change:
 
 ```diff
-/*-
- * #%L
- * Quarkus Kafka Streams Processor
 -@Decorator
 +@Dependent
  @Priority(ProcessorDecoratorPriorities.DLQ)
