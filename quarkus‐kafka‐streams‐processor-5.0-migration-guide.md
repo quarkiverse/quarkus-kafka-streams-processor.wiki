@@ -10,7 +10,7 @@ So if the processor you defined is implementing `org.apache.kafka.streams.proces
 +import org.apache.kafka.streams.processor.api.ContextualProcessor;
 +import org.apache.kafka.streams.processor.api.Record;
 
- import com.amadeus.middleware.kstream.Processor;
+ import io.quarkiverse.kafkastreamsprocessor.api.Processor;
  import lombok.extern.slf4j.Slf4j;
 
  @Processor
